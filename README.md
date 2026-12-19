@@ -1,6 +1,6 @@
 # Python Practical
 
-- **Name:** Aditya
+- **Name:** ADITYA KUMAR
 - **Roll Number:** RU-25-10088
 
 ## Questions Attempted
