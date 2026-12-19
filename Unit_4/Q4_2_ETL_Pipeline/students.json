@@ -1,0 +1,159 @@
+{
+    "summary": {
+        "total_records": 12,
+        "mean_score": 74.25,
+        "min_score": 38,
+        "max_score": 95,
+        "count_per_branch": {
+            "CSE": 5,
+            "ECE": 4,
+            "ME": 3
+        },
+        "score_threshold": 75,
+        "filtered_count": 8
+    },
+    "filtered_students": [
+        {
+            "ID": 1,
+            "Name": "Aditya",
+            "Branch": "CSE",
+            "Score": 92,
+            "Status": "Pass"
+        },
+        {
+            "ID": 2,
+            "Name": "Raunak",
+            "Branch": "CSE",
+            "Score": 85,
+            "Status": "Pass"
+        },
+        {
+            "ID": 3,
+            "Name": "Akshat",
+            "Branch": "ECE",
+            "Score": 78,
+            "Status": "Pass"
+        },
+        {
+            "ID": 4,
+            "Name": "Priya",
+            "Branch": "CSE",
+            "Score": 95,
+            "Status": "Pass"
+        },
+        {
+            "ID": 6,
+            "Name": "Sneha",
+            "Branch": "ECE",
+            "Score": 88,
+            "Status": "Pass"
+        },
+        {
+            "ID": 8,
+            "Name": "Kavita",
+            "Branch": "CSE",
+            "Score": 81,
+            "Status": "Pass"
+        },
+        {
+            "ID": 10,
+            "Name": "Anjali",
+            "Branch": "ME",
+            "Score": 90,
+            "Status": "Pass"
+        },
+        {
+            "ID": 12,
+            "Name": "Neha",
+            "Branch": "ECE",
+            "Score": 76,
+            "Status": "Pass"
+        }
+    ],
+    "all_students": [
+        {
+            "ID": 1,
+            "Name": "Aditya",
+            "Branch": "CSE",
+            "Score": 92,
+            "Status": "Pass"
+        },
+        {
+            "ID": 2,
+            "Name": "Raunak",
+            "Branch": "CSE",
+            "Score": 85,
+            "Status": "Pass"
+        },
+        {
+            "ID": 3,
+            "Name": "Akshat",
+            "Branch": "ECE",
+            "Score": 78,
+            "Status": "Pass"
+        },
+        {
+            "ID": 4,
+            "Name": "Priya",
+            "Branch": "CSE",
+            "Score": 95,
+            "Status": "Pass"
+        },
+        {
+            "ID": 5,
+            "Name": "Rahul",
+            "Branch": "ME",
+            "Score": 64,
+            "Status": "Pass"
+        },
+        {
+            "ID": 6,
+            "Name": "Sneha",
+            "Branch": "ECE",
+            "Score": 88,
+            "Status": "Pass"
+        },
+        {
+            "ID": 7,
+            "Name": "Amit",
+            "Branch": "ME",
+            "Score": 45,
+            "Status": "Fail"
+        },
+        {
+            "ID": 8,
+            "Name": "Kavita",
+            "Branch": "CSE",
+            "Score": 81,
+            "Status": "Pass"
+        },
+        {
+            "ID": 9,
+            "Name": "Vikash",
+            "Branch": "ECE",
+            "Score": 59,
+            "Status": "Pass"
+        },
+        {
+            "ID": 10,
+            "Name": "Anjali",
+            "Branch": "ME",
+            "Score": 90,
+            "Status": "Pass"
+        },
+        {
+            "ID": 11,
+            "Name": "Rohan",
+            "Branch": "CSE",
+            "Score": 38,
+            "Status": "Fail"
+        },
+        {
+            "ID": 12,
+            "Name": "Neha",
+            "Branch": "ECE",
+            "Score": 76,
+            "Status": "Pass"
+        }
+    ]
+}

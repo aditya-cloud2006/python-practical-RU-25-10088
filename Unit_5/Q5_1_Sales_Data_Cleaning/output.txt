@@ -1,0 +1,141 @@
+[demo mode]
+=== Q5.1 Sales Data Cleaning & Aggregation ===
+
+Raw sales data (with NaN values and 2 duplicate rows):
+ Order_ID    Product    Category       Date Region  Units_Sold  Unit_Price
+      101     Laptop Electronics 2026-01-03  North         2.0     55000.0
+      102      Mouse Accessories 2026-01-04  South        10.0       800.0
+      103   Keyboard Accessories 2026-01-05   East         6.0      1500.0
+      104    Monitor Electronics 2026-01-06   West         3.0     12000.0
+      105 Headphones Accessories 2026-01-07  North         8.0      2500.0
+      106     Laptop Electronics 2026-01-08  South         1.0     55000.0
+      107      Mouse Accessories 2026-01-09    NaN        12.0       800.0
+      108     Tablet Electronics 2026-01-10   West         4.0     18000.0
+      109   Keyboard Accessories 2026-01-11   East         NaN      1500.0
+      110    Monitor         NaN 2026-01-12  North         4.0     12000.0
+      111 Headphones Accessories 2026-01-13  South         7.0         NaN
+      112     Tablet Electronics 2026-01-14   East         3.0     18000.0
+      113     Laptop Electronics 2026-01-15   West         2.0     55000.0
+      114      Mouse Accessories 2026-01-16  North         9.0       800.0
+      115    Monitor Electronics 2026-01-17  South         4.0     12000.0
+      102      Mouse Accessories 2026-01-04  South        10.0       800.0
+      107      Mouse Accessories 2026-01-09    NaN        12.0       800.0
+
+Missing values per column (raw):
+Order_ID      0
+Product       0
+Category      1
+Date          0
+Region        2
+Units_Sold    1
+Unit_Price    1
+
+Duplicate rows in raw data: 2
+
+Saved raw data to: sales_data.csv
+
+--- Cleaning steps ---
+Rows before cleaning: 17
+Rows after removing duplicates: 15
+Units_Sold: filling 1 missing value(s) with median = 4.0
+Unit_Price: filling 1 missing value(s) with median = 12000.0
+Category: filling 1 missing value(s) with mode = Accessories
+Region: filling 1 missing value(s) with mode = North
+
+Cleaned sales data (with Total_Sales):
+ Order_ID    Product    Category       Date Region  Units_Sold  Unit_Price  Total_Sales
+      101     Laptop Electronics 2026-01-03  North           2     55000.0     110000.0
+      102      Mouse Accessories 2026-01-04  South          10       800.0       8000.0
+      103   Keyboard Accessories 2026-01-05   East           6      1500.0       9000.0
+      104    Monitor Electronics 2026-01-06   West           3     12000.0      36000.0
+      105 Headphones Accessories 2026-01-07  North           8      2500.0      20000.0
+      106     Laptop Electronics 2026-01-08  South           1     55000.0      55000.0
+      107      Mouse Accessories 2026-01-09  North          12       800.0       9600.0
+      108     Tablet Electronics 2026-01-10   West           4     18000.0      72000.0
+      109   Keyboard Accessories 2026-01-11   East           4      1500.0       6000.0
+      110    Monitor Accessories 2026-01-12  North           4     12000.0      48000.0
+      111 Headphones Accessories 2026-01-13  South           7     12000.0      84000.0
+      112     Tablet Electronics 2026-01-14   East           3     18000.0      54000.0
+      113     Laptop Electronics 2026-01-15   West           2     55000.0     110000.0
+      114      Mouse Accessories 2026-01-16  North           9       800.0       7200.0
+      115    Monitor Electronics 2026-01-17  South           4     12000.0      48000.0
+
+Missing values after cleaning: 0
+
+Saved cleaned data to: cleaned_sales.csv
+
+--- Filtering examples ---
+
+loc: North region orders (Order_ID, Product, Total_Sales):
+ Order_ID    Product  Total_Sales
+      101     Laptop     110000.0
+      105 Headphones      20000.0
+      107      Mouse       9600.0
+      110    Monitor      48000.0
+      114      Mouse       7200.0
+
+loc: high-value orders where Total_Sales > 50000:
+ Order_ID    Product    Category       Date Region  Units_Sold  Unit_Price  Total_Sales
+      101     Laptop Electronics 2026-01-03  North           2     55000.0     110000.0
+      106     Laptop Electronics 2026-01-08  South           1     55000.0      55000.0
+      108     Tablet Electronics 2026-01-10   West           4     18000.0      72000.0
+      111 Headphones Accessories 2026-01-13  South           7     12000.0      84000.0
+      112     Tablet Electronics 2026-01-14   East           3     18000.0      54000.0
+      113     Laptop Electronics 2026-01-15   West           2     55000.0     110000.0
+
+iloc: first 3 rows, first 4 columns (by position):
+ Order_ID  Product    Category       Date
+      101   Laptop Electronics 2026-01-03
+      102    Mouse Accessories 2026-01-04
+      103 Keyboard Accessories 2026-01-05
+
+iloc: last row (by position):
+Order_ID                       115
+Product                    Monitor
+Category               Electronics
+Date           2026-01-17 00:00:00
+Region                       South
+Units_Sold                       4
+Unit_Price                 12000.0
+Total_Sales                48000.0
+
+--- Grouped summary by Region ---
+        Total_Sales_Sum  Total_Sales_Mean  Order_Count  Units_Sold_Sum
+Region                                                                
+East            69000.0          23000.00            3              13
+North          194800.0          38960.00            5              35
+South          195000.0          48750.00            4              22
+West           218000.0          72666.67            3               9
+
+--- Grouped summary by Category ---
+             Total_Sales_Sum  Total_Sales_Mean  Order_Count  Units_Sold_Sum
+Category                                                                   
+Accessories         191800.0          23975.00            8              60
+Electronics         485000.0          69285.71            7              19
+
+--- Grouped summary by Region and Category ---
+                    Total_Sales_Sum  Total_Sales_Mean  Order_Count
+Region Category                                                   
+East   Accessories          15000.0           7500.00            2
+       Electronics          54000.0          54000.00            1
+North  Accessories          84800.0          21200.00            4
+       Electronics         110000.0         110000.00            1
+South  Accessories          92000.0          46000.00            2
+       Electronics         103000.0          51500.00            2
+West   Electronics         218000.0          72666.67            3
+
+--- describe() of numeric columns ---
+       Order_ID                 Date  Units_Sold  Unit_Price  Total_Sales
+count     15.00                   15       15.00       15.00        15.00
+mean     108.00  2026-01-10 00:00:00        5.27    17126.67     45120.00
+min      101.00  2026-01-03 00:00:00        1.00      800.00      6000.00
+25%      104.50  2026-01-06 12:00:00        3.00     1500.00      9300.00
+50%      108.00  2026-01-10 00:00:00        4.00    12000.00     48000.00
+75%      111.50  2026-01-13 12:00:00        7.50    18000.00     63500.00
+max      115.00  2026-01-17 00:00:00       12.00    55000.00    110000.00
+std        4.47                  NaN        3.26    20549.29     36324.71
+
+Grand total sales: 676,800.00
+Average order value: 45,120.00
+
+Done.

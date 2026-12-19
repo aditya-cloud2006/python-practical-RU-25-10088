@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<students>
+    <summary>
+        <total_records>12</total_records>
+        <mean_score>74.25</mean_score>
+        <min_score>38</min_score>
+        <max_score>95</max_score>
+        <score_threshold>75</score_threshold>
+    </summary>
+    <filtered_students>
+        <student id="1">
+            <name>Aditya</name>
+            <branch>CSE</branch>
+            <score>92</score>
+            <status>Pass</status>
+        </student>
+        <student id="2">
+            <name>Raunak</name>
+            <branch>CSE</branch>
+            <score>85</score>
+            <status>Pass</status>
+        </student>
+        <student id="3">
+            <name>Akshat</name>
+            <branch>ECE</branch>
+            <score>78</score>
+            <status>Pass</status>
+        </student>
+        <student id="4">
+            <name>Priya</name>
+            <branch>CSE</branch>
+            <score>95</score>
+            <status>Pass</status>
+        </student>
+        <student id="6">
+            <name>Sneha</name>
+            <branch>ECE</branch>
+            <score>88</score>
+            <status>Pass</status>
+        </student>
+        <student id="8">
+            <name>Kavita</name>
+            <branch>CSE</branch>
+            <score>81</score>
+            <status>Pass</status>
+        </student>
+        <student id="10">
+            <name>Anjali</name>
+            <branch>ME</branch>
+            <score>90</score>
+            <status>Pass</status>
+        </student>
+        <student id="12">
+            <name>Neha</name>
+            <branch>ECE</branch>
+            <score>76</score>
+            <status>Pass</status>
+        </student>
+    </filtered_students>
+</students>

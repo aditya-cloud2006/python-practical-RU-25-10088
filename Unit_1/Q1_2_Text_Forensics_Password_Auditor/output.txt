@@ -1,0 +1,41 @@
+=== DEMO MODE: Text Forensics & Password Policy Auditor ===
+Running fixed sample data through every feature.
+
+---------- Text Forensics Report ----------
+Paragraph      : Madam level radar! Aditya is learning Python in 2026. Contact him at aditya.kumar@gmail.com or call 9876543210 today. Was it a racecar? Yes, it was a racecar.
+Word count     : 26
+Sentence count : 5
+Total characters: 158
+Character breakdown:
+  uppercase       : 6
+  lowercase       : 104
+  digits          : 14
+  special symbols : 9
+  spaces          : 25
+Palindrome words: ['madam', 'level', 'radar', 'racecar']
+Reversed words  : ['madaM', 'level', 'radar', 'aytidA', 'si', 'gninrael', 'nohtyP', 'ni', '6202', 'tcatnoC', 'mih', 'ta', 'moc.liamg@ramuk.aytida', 'ro', 'llac', '0123456789', 'yadot', 'saW', 'ti', 'a', 'racecar', 'seY', 'ti', 'saw', 'a', 'racecar']
+Words in reverse order: racecar. a was it Yes, racecar? a it Was today. 9876543210 call or aditya.kumar@gmail.com at him Contact 2026. in Python learning is Aditya radar! level Madam
+Preview (first 40 characters): Madam level radar! Aditya is learning Py...
+Masked preview : Madam level radar! Aditya is learning Python in 2026. Contact him at a***@gmail.com or call ********10 today. Was it a racecar? Yes, it was a racecar.
+
+Sample password 1 (strong):
+
+---------- Password Policy Audit ----------
+Password (masked): P************6  (length 14)
+  [PASS] Length at least 10 characters
+  [PASS] Mixed case (uppercase + lowercase)
+  [PASS] Contains at least one digit
+  [PASS] Contains at least one symbol
+  [PASS] No spaces
+Strength score: 5 / 5  (Strong)
+
+Sample password 2 (weak, for comparison):
+
+---------- Password Policy Audit ----------
+Password (masked): a*****3  (length 7)
+  [FAIL] Length at least 10 characters
+  [FAIL] Mixed case (uppercase + lowercase)
+  [PASS] Contains at least one digit
+  [FAIL] Contains at least one symbol
+  [FAIL] No spaces
+Strength score: 1 / 5  (Weak)

@@ -1,0 +1,75 @@
+[demo mode]
+=== Q5.2 Student Performance Report ===
+
+Students: 22   Subjects: Maths, Physics, Chemistry, English, Computer
+
+Student marks, total, percentage and grade:
+   Student  Maths  Physics  Chemistry  English  Computer  Total  Percentage Grade
+Student_01     83       69         66       67        76    361        72.2     B
+Student_02     54       55         55       72        46    282        56.4     C
+Student_03     72       69         83       89        76    389        77.8     B
+Student_04     72       72         87       88        86    405        81.0     B
+Student_05     30       39         38       39        45    191        38.2     F
+Student_06     49       53         47       49        53    251        50.2     D
+Student_07     53       65         63       62        65    308        61.6     C
+Student_08     76       53         71       44        58    302        60.4     C
+Student_09     67       72         73       74        62    348        69.6     C
+Student_10     49       62         51       40        42    244        48.8     D
+Student_11     70       84         81       86        75    396        79.2     B
+Student_12     79       84         75       82        71    391        78.2     B
+Student_13     63       63         55       72        62    315        63.0     C
+Student_14     83       88         87       90        82    430        86.0     A
+Student_15     69       72         56       59        60    316        63.2     C
+Student_16     43       57         44       49        66    259        51.8     D
+Student_17     68       79         62       69        62    340        68.0     C
+Student_18     48       60         34       56        54    252        50.4     D
+Student_19     73       65         80       74        82    374        74.8     B
+Student_20     65       81         63       55        67    331        66.2     C
+Student_21     65       77         72       67        78    359        71.8     B
+Student_22     44       49         47       52        42    234        46.8     D
+
+Saved student data to: student_marks.csv
+
+Subject averages (out of 100):
+Maths        62.50
+Physics      66.73
+Chemistry    63.18
+English      65.23
+Computer     64.09
+
+Subject summary (describe):
+       Maths  Physics  Chemistry  English  Computer
+count  22.00    22.00      22.00    22.00     22.00
+mean   62.50    66.73      63.18    65.23     64.09
+std    14.25    12.69      15.77    16.02     13.34
+min    30.00    39.00      34.00    39.00     42.00
+25%    50.00    57.75      52.00    52.75     55.00
+50%    66.00    67.00      63.00    67.00     63.50
+75%    72.00    75.75      74.50    74.00     75.75
+max    83.00    88.00      87.00    90.00     86.00
+
+Grade distribution (count):
+Grade
+A    1
+B    7
+C    8
+D    5
+F    1
+
+Grade distribution (percentage):
+Grade
+A     4.55
+B    31.82
+C    36.36
+D    22.73
+F     4.55
+
+Top student: Student_14 - 86.00% (Grade A, Total 430/500)
+Class average percentage: 64.35%
+
+Charts saved (dpi=200):
+  chart_bar_subject_averages.png (82832 bytes)
+  chart_pie_grade_distribution.png (170599 bytes)
+  chart_histogram_percentages.png (68892 bytes)
+
+Done.

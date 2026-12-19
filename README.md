@@ -1,1 +1,0 @@
-# python-practical-RU-25-10088

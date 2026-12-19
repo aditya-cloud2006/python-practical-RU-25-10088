@@ -1,0 +1,68 @@
+============================================================
+Q3.1 Multi-Account Banking Application - Demo
+============================================================
+
+--- Validating account numbers (@staticmethod) ---
+1002003001: Valid
+12345: Invalid
+100200300A: Invalid
+1002003002: Valid
+
+--- Creating accounts ---
+Account: 1002003001 | Holder: Aditya | Balance: Rs. 50,000.00
+Account: 1002003002 | Holder: Priya | Balance: Rs. 30,000.00
+Account: 1002003003 | Holder: Rahul | Balance: Rs. 10,000.00
+Total accounts created: 3
+Current interest rate: 4.00%
+
+--- Deposit ---
+Deposited Rs. 15,000.00 in 1002003001. New balance: Rs. 65,000.00
+Deposited Rs. 5,000.00 in 1002003002. New balance: Rs. 35,000.00
+
+--- Withdraw ---
+Withdrew Rs. 4,000.00 from 1002003003. New balance: Rs. 6,000.00
+Trying to withdraw more than balance (overdraft protection):
+Withdrawal failed (overdraft protection): Rs. 20,000.00 is more than balance Rs. 6,000.00 in 1002003003.
+
+--- Transfer between accounts ---
+Transferred Rs. 10,000.00 from 1002003001 (Aditya) to 1002003002 (Priya).
+  Sender balance  : Rs. 55,000.00
+  Receiver balance: Rs. 45,000.00
+Trying a transfer larger than the sender's balance:
+Transfer failed: Rs. 50,000.00 is more than balance Rs. 6,000.00 in 1002003003.
+
+--- Updating interest rate (@classmethod) ---
+Bank interest rate updated to 5.50%
+Interest rate seen by all accounts: 5.50%
+Interest Rs. 3,025.00 credited to 1002003001. New balance: Rs. 58,025.00
+Interest Rs. 2,475.00 credited to 1002003002. New balance: Rs. 47,475.00
+Interest Rs. 330.00 credited to 1002003003. New balance: Rs. 6,330.00
+
+--- Final balances ---
+Account: 1002003001 | Holder: Aditya | Balance: Rs. 58,025.00
+Account: 1002003002 | Holder: Priya | Balance: Rs. 47,475.00
+Account: 1002003003 | Holder: Rahul | Balance: Rs. 6,330.00
+
+--- Transaction histories ---
+
+Transaction history for 1002003001 (Aditya):
+  1. Account opened with Rs. 50,000.00
+  2. Deposited Rs. 15,000.00 | Balance: Rs. 65,000.00
+  3. Transferred Rs. 10,000.00 to 1002003002 (Priya) | Balance: Rs. 55,000.00
+  4. Interest credited Rs. 3,025.00 at 5.50% | Balance: Rs. 58,025.00
+
+Transaction history for 1002003002 (Priya):
+  1. Account opened with Rs. 30,000.00
+  2. Deposited Rs. 5,000.00 | Balance: Rs. 35,000.00
+  3. Received Rs. 10,000.00 from 1002003001 (Aditya) | Balance: Rs. 45,000.00
+  4. Interest credited Rs. 2,475.00 at 5.50% | Balance: Rs. 47,475.00
+
+Transaction history for 1002003003 (Rahul):
+  1. Account opened with Rs. 10,000.00
+  2. Withdrew Rs. 4,000.00 | Balance: Rs. 6,000.00
+  3. FAILED withdrawal of Rs. 20,000.00 (insufficient balance)
+  4. FAILED transfer of Rs. 50,000.00 to 1002003001 (insufficient balance)
+  5. Interest credited Rs. 330.00 at 5.50% | Balance: Rs. 6,330.00
+
+Total accounts in bank: 3
+Demo finished.

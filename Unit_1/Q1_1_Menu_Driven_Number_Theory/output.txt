@@ -1,0 +1,70 @@
+=== DEMO MODE: Menu-Driven Number Theory & Pattern Suite ===
+Running fixed sample data through every menu option.
+
+
+========== Number Theory & Pattern Suite ==========
+  1. Prime check and prime factors
+  2. Armstrong and palindrome verification
+  3. GCD and LCM calculation
+  4. Numeric pyramid pattern
+  5. (Coming soon) Future feature
+  0. Exit
+===================================================
+
+--- Option 1: Prime check and prime factors ---
+
+Number: 84
+  84 is NOT a prime number.
+  Prime factors: [2, 2, 3, 7]
+  84 = 2 x 2 x 3 x 7
+
+Number: 97
+  97 is a PRIME number.
+  Prime factors: [97]
+  97 = 97
+
+Number: 1
+  1 is NOT a prime number.
+  Prime factors: none (0 and 1 have no prime factors).
+
+--- Option 2: Armstrong and palindrome verification ---
+
+Number: 153
+  153 is an ARMSTRONG number.
+  153 is NOT a palindrome number.
+
+Number: 121
+  121 is NOT an Armstrong number.
+  121 is a PALINDROME number.
+
+Number: 123
+  123 is NOT an Armstrong number.
+  123 is NOT a palindrome number.
+
+--- Option 3: GCD and LCM calculation ---
+
+Numbers: 36 and 48
+  GCD(36, 48) = 12
+  LCM(36, 48) = 144
+
+Numbers: 7 and 5
+  GCD(7, 5) = 1
+  LCM(7, 5) = 35
+
+--- Option 4: Numeric pyramid pattern ---
+
+Numeric pyramid with 5 row(s):
+        1
+      1 2 1
+    1 2 3 2 1
+  1 2 3 4 3 2 1
+1 2 3 4 5 4 3 2 1
+
+--- Option 5: Future feature (pass placeholder) ---
+  This feature is coming soon. Please choose another option.
+
+--- Invalid choice handling ---
+  Sample invalid choice: 9 -> Invalid choice. Please enter a number from 0 to 5. (re-prompt with continue)
+
+--- Option 0: Exit ---
+Thank you for using the suite. Goodbye! (menu loop ends with break)

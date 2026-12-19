@@ -1,0 +1,78 @@
+============================================================
+Q2.3 Fault-Tolerant Scientific Calculator & Logger - DEMO
+============================================================
+
+-- Arithmetic operations --
+  15 + 7 = 22
+  [Audit] Operation 'add' -> SUCCESS - logged to history. History size: 1
+  15 - 7 = 8
+  [Audit] Operation 'subtract' -> SUCCESS - logged to history. History size: 2
+  6 * 8 = 48
+  [Audit] Operation 'multiply' -> SUCCESS - logged to history. History size: 3
+  100 / 4 = 25.0
+  [Audit] Operation 'divide' -> SUCCESS - logged to history. History size: 4
+
+-- Power, square root, logarithm --
+  2 ^ 10 = 1024.0
+  [Audit] Operation 'power' -> SUCCESS - logged to history. History size: 5
+  sqrt(144) = 12.0
+  [Audit] Operation 'sqrt' -> SUCCESS - logged to history. History size: 6
+  sqrt(2) = 1.4142135623730951
+  [Audit] Operation 'sqrt' -> SUCCESS - logged to history. History size: 7
+  log10(1000) = 3.0
+  [Audit] Operation 'log' -> SUCCESS - logged to history. History size: 8
+  ln(2.718281828459045) = 1.0
+  [Audit] Operation 'ln' -> SUCCESS - logged to history. History size: 9
+
+-- Trigonometric operations (degrees) --
+  sin(90 degrees) = 1.0
+  [Audit] Operation 'sin' -> SUCCESS - logged to history. History size: 10
+  cos(0 degrees) = 1.0
+  [Audit] Operation 'cos' -> SUCCESS - logged to history. History size: 11
+  cos(60 degrees) = 0.5000000000000001
+  [Audit] Operation 'cos' -> SUCCESS - logged to history. History size: 12
+  tan(45 degrees) = 0.9999999999999999
+  [Audit] Operation 'tan' -> SUCCESS - logged to history. History size: 13
+
+-- Error cases (program must not crash) --
+Division by zero:
+  [ZeroDivisionError] Cannot divide by zero: 10 / 0
+  [Audit] Operation 'divide' -> FAILED - not logged. History size: 13
+Square root of negative number (custom exception):
+  [NegativeSqrtError] Square root of negative number -25 is not allowed.
+  [Audit] Operation 'sqrt' -> FAILED - not logged. History size: 13
+Logarithm of negative number:
+  [ValueError] Invalid value for log10(-100): math domain error
+  [Audit] Operation 'log' -> FAILED - not logged. History size: 13
+Logarithm of zero:
+  [ValueError] Invalid value for log10(0): math domain error
+  [Audit] Operation 'log' -> FAILED - not logged. History size: 13
+Natural log of zero:
+  [ValueError] Invalid value for ln(0): math domain error
+  [Audit] Operation 'ln' -> FAILED - not logged. History size: 13
+Overflow (very large power):
+  [OverflowError] Result is too large to represent: 10 ^ 10000
+  [Audit] Operation 'power' -> FAILED - not logged. History size: 13
+
+-- Calculator still works after errors --
+  2 + 3 = 5
+  [Audit] Operation 'add' -> SUCCESS - logged to history. History size: 14
+
+--- Calculation History (valid calculations only) ---
+  1. [add] 15 + 7 = 22
+  2. [subtract] 15 - 7 = 8
+  3. [multiply] 6 * 8 = 48
+  4. [divide] 100 / 4 = 25.0
+  5. [power] 2 ^ 10 = 1024.0
+  6. [sqrt] sqrt(144) = 12.0
+  7. [sqrt] sqrt(2) = 1.4142135623730951
+  8. [log] log10(1000) = 3.0
+  9. [ln] ln(2.718281828459045) = 1.0
+  10. [sin] sin(90 degrees) = 1.0
+  11. [cos] cos(0 degrees) = 1.0
+  12. [cos] cos(60 degrees) = 0.5000000000000001
+  13. [tan] tan(45 degrees) = 0.9999999999999999
+  14. [add] 2 + 3 = 5
+  Total valid calculations: 14
+
+Demo completed successfully.

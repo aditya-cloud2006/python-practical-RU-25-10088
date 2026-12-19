@@ -1,0 +1,44 @@
+============================================================
+Q2.2 Functional Data Pipeline & Recursive Toolkit - DEMO
+============================================================
+
+(a) Recursive functions
+  Fibonacci sequence (10 terms) : [0, 1, 1, 2, 3, 5, 8, 13, 21, 34]
+  fibonacci(10)                 : 55
+  factorial(5)                  : 120
+  factorial(0)                  : 1
+  recursive_list_sum([10, 20, 30, 40, 50]) : 150
+  Sorted list for binary search : [5, 12, 18, 25, 34, 47, 59]
+  binary_search(25) -> index    : 3
+  binary_search(99) -> index    : -1 (not found)
+
+(b) Default arguments, keyword arguments, local vs global scope
+  greet_user() [defaults]                 : Hello, Student!
+  greet_user('Aditya')                    : Hello, Aditya!
+  greet_user(greeting='Namaste', name='Aditya') [keyword args]: Namaste, Aditya!
+  apply_discount(1000) [default 10%]      : Rs. 900.00 (saved Rs. 100.00)
+  apply_discount(1000, discount_percent=25) [keyword]: Rs. 750.00 (saved Rs. 250.00)
+  Scope demo:
+  Inside scope_demo(), local total_operations_local = 999
+  Inside scope_demo(), global total_operations     = 476
+  The local variable disappears after the function ends;
+  the global counter keeps its value for the whole program.
+
+(c) Data pipeline using map(), lambda and filter()
+  Original list            : [-15, 8, -3, 12, 7, 20, -1, 5, 16, 9]
+  Cleaned (negatives out)  : [8, 12, 7, 20, 5, 16, 9]
+  Even numbers             : [8, 12, 20, 16]
+  Odd numbers              : [7, 5, 9]
+  Squared (map + lambda)   : [64, 144, 49, 400, 25, 256, 81]
+  Discounted 10% (map)    : [7.2, 10.8, 6.3, 18.0, 4.5, 14.4, 8.1]
+
+  Second pipeline example (20% discount):
+  Original list            : [100, -50, 200, 33, 44]
+  Cleaned (negatives out)  : [100, 200, 33, 44]
+  Even numbers             : [100, 200, 44]
+  Odd numbers              : [33]
+  Squared (map + lambda)   : [10000, 40000, 1089, 1936]
+  Discounted 20% (map)    : [80.0, 160.0, 26.4, 35.2]
+
+Total operations executed (global counter): 478
+Demo completed successfully.

@@ -1,0 +1,58 @@
+======================================================================
+Q3.2 University Employee & Payroll System - Demo
+======================================================================
+
+Employee details (display_info is overridden per type):
+----------------------------------------------------------------------
+ID: E101 | Name: Dr. Sharma | Department: Computer Science | Type: Full-Time
+    Base: Rs. 80,000.00 | HRA (20%): Rs. 16,000.00 | DA (10%): Rs. 8,000.00 | Bonus: Rs. 10,000.00
+ID: E102 | Name: Prof. Verma | Department: Mathematics | Type: Full-Time
+    Base: Rs. 70,000.00 | HRA (20%): Rs. 14,000.00 | DA (10%): Rs. 7,000.00 | Bonus: Rs. 5,000.00
+ID: E201 | Name: Ms. Gupta | Department: Physics | Type: Part-Time
+    Hourly rate: Rs. 600.00 | Hours worked: 60
+ID: E202 | Name: Mr. Khan | Department: Chemistry | Type: Part-Time
+    Hourly rate: Rs. 500.00 | Hours worked: 45
+ID: E301 | Name: Aditya | Department: Computer Science | Type: Intern
+    Stipend: Rs. 15,000.00 | Attendance factor: 0.90 (90%)
+ID: E302 | Name: Sneha | Department: Electronics | Type: Intern
+    Stipend: Rs. 12,000.00 | Attendance factor: 1.00 (100%)
+
+======================================================================
+University Monthly Payroll Report
+======================================================================
+ID: E101 | Name: Dr. Sharma | Department: Computer Science | Type: Full-Time
+    Base: Rs. 80,000.00 | HRA (20%): Rs. 16,000.00 | DA (10%): Rs. 8,000.00 | Bonus: Rs. 10,000.00
+    Monthly salary: Rs. 114,000.00
+----------------------------------------------------------------------
+ID: E102 | Name: Prof. Verma | Department: Mathematics | Type: Full-Time
+    Base: Rs. 70,000.00 | HRA (20%): Rs. 14,000.00 | DA (10%): Rs. 7,000.00 | Bonus: Rs. 5,000.00
+    Monthly salary: Rs. 96,000.00
+----------------------------------------------------------------------
+ID: E201 | Name: Ms. Gupta | Department: Physics | Type: Part-Time
+    Hourly rate: Rs. 600.00 | Hours worked: 60
+    Monthly salary: Rs. 36,000.00
+----------------------------------------------------------------------
+ID: E202 | Name: Mr. Khan | Department: Chemistry | Type: Part-Time
+    Hourly rate: Rs. 500.00 | Hours worked: 45
+    Monthly salary: Rs. 22,500.00
+----------------------------------------------------------------------
+ID: E301 | Name: Aditya | Department: Computer Science | Type: Intern
+    Stipend: Rs. 15,000.00 | Attendance factor: 0.90 (90%)
+    Monthly salary: Rs. 13,500.00
+----------------------------------------------------------------------
+ID: E302 | Name: Sneha | Department: Electronics | Type: Intern
+    Stipend: Rs. 12,000.00 | Attendance factor: 1.00 (100%)
+    Monthly salary: Rs. 12,000.00
+----------------------------------------------------------------------
+Summary by employee type:
+  Full-Time : Rs. 210,000.00
+  Part-Time : Rs. 58,500.00
+  Intern    : Rs. 25,500.00
+
+Total employees: 6
+Total monthly expenditure: Rs. 294,000.00
+======================================================================
+
+Payroll generated for 6 employees.
+Total monthly expenditure: Rs. 294,000.00
+Demo finished.

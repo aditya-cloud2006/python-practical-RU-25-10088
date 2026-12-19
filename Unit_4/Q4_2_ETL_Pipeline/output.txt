@@ -1,0 +1,28 @@
+Demo mode: running the ETL pipeline.
+
+CSV created and read: students.csv (12 records)
+
+Summary Statistics:
+  Total records    : 12
+  Mean score       : 74.25
+  Min score        : 38
+  Max score        : 95
+  Count per branch :
+    CSE: 5
+    ECE: 4
+    ME: 3
+
+Students with score >= 75 (8 students):
+  1. Aditya (CSE) - 92
+  2. Raunak (CSE) - 85
+  3. Akshat (ECE) - 78
+  4. Priya (CSE) - 95
+  6. Sneha (ECE) - 88
+  8. Kavita (CSE) - 81
+  10. Anjali (ME) - 90
+  12. Neha (ECE) - 76
+
+Exported files:
+  JSON : students.json
+  XML  : students.xml
+  HTML : report.html
